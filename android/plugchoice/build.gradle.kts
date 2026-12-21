@@ -58,5 +58,5 @@ dependencies {
     // Virtual time for the client secret's 30 s timeout.
     testImplementation("org.jetbrains.kotlinx:kotlinx-coroutines-test:1.11.0")
     // The real org.json: android.jar only has stubs on the JVM.
-    testImplementation("org.json:json:20260814")
+    testImplementation("org.json:json:20261213")
 }
