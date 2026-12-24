@@ -45,7 +45,7 @@ kotlin {
 dependencies {
     // The Link screen is started through an ActivityResultContract: part of the public API.
     api("androidx.activity:activity-ktx:1.12.4")
-    implementation("androidx.core:core-ktx:1.17.0")
+    implementation("androidx.core:core-ktx:1.20.0")
     implementation("androidx.webkit:webkit:1.15.0")
     // auth.webSession: Google and Apple sign-in in Chrome's Auth Tab.
     implementation("androidx.browser:browser:1.10.0")
